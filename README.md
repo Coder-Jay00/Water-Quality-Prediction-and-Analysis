@@ -98,8 +98,11 @@ Evaluated on the held-out test set (656 samples):
 
 ---
 
-## Author
+## Student & Submission Details
 
-- **Jay Jitendra Thakkar**
-- New L J Institute of Engineering and Technology, Ahmedabad, Gujarat
-- GitHub: [@Coder-Jay00](https://github.com/Coder-Jay00)
+- **Name:** Jay Jitendra Thakkar
+- **AICTE Student ID:** `STU6206a1205c78c1644601632`
+- **Internship ID:** `INTERNSHIP_17913747656ac635adf3591`
+- **Email:** `coderjt25@gmail.com`
+- **Institution:** New L J Institute of Engineering and Technology, Ahmedabad, Gujarat
+- **GitHub:** [@Coder-Jay00](https://github.com/Coder-Jay00)
